@@ -1,0 +1,42 @@
+# Node modules
+
+node_modules/
+
+# Environment files
+
+.env
+backend/.env
+frontend/.env
+
+# Logs
+
+logs
+*.log
+npm-debug.log*
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Build
+
+dist/
+build/
+
+# Vite
+
+frontend/dist/
+
+# IDE
+
+.vscode/
+.idea/
+
+# Mongo local data
+
+/data/db
+
+# Coverage
+
+coverage/
